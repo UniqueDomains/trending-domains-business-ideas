@@ -6,8 +6,8 @@ This dataset carries the names each edition opens to every reader, up to five, f
 
 ## Files
 
-- `trending-domains.json`: the investor editions, 368 rows.
-- `business-ideas.json`: the founder editions, 230 rows.
+- `trending-domains.json`: the investor editions, 378 rows.
+- `business-ideas.json`: the founder editions, 235 rows.
 - `trending-domains.csv` and `business-ideas.csv`: the same rows and columns as CSV.
 - `DATA_DICTIONARY.md`: every column, its type and what it holds.
 - `LICENSE` and `CITATION.cff`.
